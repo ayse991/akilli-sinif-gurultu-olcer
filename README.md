@@ -1,0 +1,1 @@
+# akilli-sinif-gurultu-olcer
